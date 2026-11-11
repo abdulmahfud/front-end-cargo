@@ -23,17 +23,16 @@ import {
 import Image from "next/image";
 
 const partnerLogos = [
-  "/images/anter-aja.png",
-  "/images/jne.png",
-  "/images/lion.png",
-  "/images/id-express.png",
-  "/images/jnt-cargo.png",
-  "/images/lion.png",
-  "/images/ninja.png",
-  "/images/paxel.png",
-  "/images/pos.png",
-  "/images/sap.png",
-  "/images/sicepat.png",
+  "/images/ekspedisi/anteraja.svg",
+  "/images/ekspedisi/jne.svg",
+  "/images/ekspedisi/lion.svg",
+  "/images/ekspedisi/id-express.svg",
+  "/images/ekspedisi/jntcargo.svg",
+  "/images/ekspedisi/ninja.svg",
+  "/images/ekspedisi/paxel.svg",
+  "/images/ekspedisi/pos.svg",
+  "/images/ekspedisi/sap.svg",
+  "/images/ekspedisi/sicepat.svg",
 ];
 
 export default function Home() {
