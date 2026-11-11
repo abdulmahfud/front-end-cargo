@@ -191,7 +191,7 @@ const Footer: React.FC = () => {
               Syarat & Ketentuan
             </a>
             <a
-              href="#"
+              href="/kebijakan-privasi"
               className="text-gray-600 hover:text-blue-500 text-sm transition-colors"
             >
               Kebijakan Privasi
