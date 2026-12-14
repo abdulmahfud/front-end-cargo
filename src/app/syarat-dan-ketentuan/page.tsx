@@ -561,7 +561,7 @@ export default function SyaratDanKetentuanPage() {
                 ditagihkan adalah sebagai berikut:
                 <br />
                 <b>
-                  COD Value = Harga Barang + Ongkos Kirim + Asuransi* + Fee COD
+                  COD Value = Harga Barang + Ongkos Kirim + Asuransi
                 </b>
                 <br />
                 <i>*jika menggunakan fitur asuransi</i>
