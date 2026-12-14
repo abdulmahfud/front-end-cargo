@@ -196,6 +196,12 @@ const Footer: React.FC = () => {
             >
               Kebijakan Privasi
             </a>
+            <a
+              href="/kebijakan-refund"
+              className="text-gray-600 hover:text-blue-500 text-sm transition-colors"
+            >
+              Kebijakan Refund
+            </a>
           </div>
         </div>
       </div>
