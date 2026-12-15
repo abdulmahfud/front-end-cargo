@@ -6,7 +6,6 @@ import {
   Instagram,
   Linkedin,
   Mail,
-  Phone,
   MapPin,
   HousePlus,
 } from "lucide-react";
@@ -112,22 +111,6 @@ const Footer: React.FC = () => {
               </li>
               <li>
                 <a
-                  href="#"
-                  className="text-gray-600 hover:text-blue-500 transition-colors"
-                >
-                  Karir
-                </a>
-              </li>
-              <li>
-                <a
-                  href="#"
-                  className="text-gray-600 hover:text-blue-500 transition-colors"
-                >
-                  Partner Bisnis
-                </a>
-              </li>
-              <li>
-                <a
                   href="/blog"
                   className="text-gray-600 hover:text-blue-500 transition-colors"
                 >
@@ -163,12 +146,8 @@ const Footer: React.FC = () => {
                   className="text-blue-500 mr-3 mt-1 flex-shrink-0"
                 />
                 <span className="text-gray-600">
-                Jl. Tubanan PLTU, Tubanan Kec. Kembang Kabupaten. Jepara, Jawa Tengah 59354
+                Jl. Tubanan PLTU, Tubanan Kec. Kembang Kabupaten. Jepara, Jawa Tengah 59353
                 </span>
-              </li>
-              <li className="flex items-center">
-                <Phone size={20} className="text-blue-500 mr-3 flex-shrink-0" />
-                <span className="text-gray-600">08214132213</span>
               </li>
               <li className="flex items-center">
                 <Mail size={20} className="text-blue-500 mr-3 flex-shrink-0" />
