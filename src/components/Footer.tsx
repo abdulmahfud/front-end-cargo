@@ -146,7 +146,7 @@ const Footer: React.FC = () => {
                   className="text-blue-500 mr-3 mt-1 flex-shrink-0"
                 />
                 <span className="text-gray-600">
-                Jl. Tubanan PLTU, Tubanan Kec. Kembang Kabupaten. Jepara, Jawa Tengah 59353
+                Jl. Tubanan PLTU, Tubanan Kec. Kembang Kabupaten. Jepara, Jawa Tengah 59453
                 </span>
               </li>
               <li className="flex items-center">
