@@ -202,6 +202,12 @@ const Footer: React.FC = () => {
             >
               Kebijakan Refund
             </a>
+            <a
+              href="/hapus-akun"
+              className="text-gray-600 hover:text-blue-500 text-sm transition-colors"
+            >
+              Hapus Akun
+            </a>
           </div>
         </div>
       </div>
