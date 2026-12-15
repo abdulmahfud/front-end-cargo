@@ -206,7 +206,7 @@ export default function Home() {
                 </a>
 
                 <a
-                  href="https://wa.me/6281330323559"
+                  href="https://wa.me/628214132213"
                   target="_blank"
                   className="w-full sm:w-auto"
                 >

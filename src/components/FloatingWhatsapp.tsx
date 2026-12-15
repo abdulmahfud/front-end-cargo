@@ -6,7 +6,7 @@ import Image from "next/image";
 const FloatingWhatsApp = () => {
   return (
     <motion.a
-      href="https://wa.me/6281330323559" 
+      href="https://wa.me/628214132213" 
       target="_blank"
       rel="noopener noreferrer"
       className="fixed bottom-6 right-6"
